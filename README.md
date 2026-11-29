@@ -16,12 +16,12 @@ Right now I'm a tech lead at Texas Convergent and do QA on the Quest platform at
 
 ### Stats
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AbhishekS-06&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="165" src="https://streak-stats.demolab.com?user=AbhishekS-06&theme=github-dark-blue&hide_border=true" />
-</p>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbhishekS-06&theme=github_dark" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=AbhishekS-06&theme=github-compact&hide_border=true" />
+<p>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbhishekS-06&theme=github_dark" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbhishekS-06&theme=github_dark" />
+</p>
 
 ---
 
